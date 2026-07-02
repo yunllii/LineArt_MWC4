@@ -1,0 +1,12 @@
+{
+  "name": "lineart-mwc4",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MWC4 Line Art — a hand-drawn Magic Wheelchair rendered as expressive black line-art strokes in a rotatable Three.js scene.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check src/app.js && node --check src/widget.js && node --check src/scene-controller.js && node --check src/line-art-chair.js && node --check src/audio-controller.js && node --check src/config.js && node --check 2DLineArt_Experiment/src/app.js && node --check 2DLineArt_Experiment/src/audio-controller.js && node --check 2DLineArt_Experiment/src/config.js && node --check server.js"
+  }
+}
